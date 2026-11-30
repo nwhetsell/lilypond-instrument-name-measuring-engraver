@@ -7,7 +7,7 @@
 #(define max-short-indent 0)
 #(define max-short-instrument-name-width 0)
 
-#(define force-short-names #f)
+#(define-public force-short-names #f)
 
 \layout {
   \context {
